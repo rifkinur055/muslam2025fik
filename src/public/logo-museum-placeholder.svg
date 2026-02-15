@@ -1,0 +1,41 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background Circle -->
+  <circle cx="256" cy="256" r="256" fill="#F59E0B"/>
+  
+  <!-- Inner Circle Border -->
+  <circle cx="256" cy="256" r="230" fill="none" stroke="#78350F" stroke-width="4"/>
+  
+  <!-- Simplified Bridge Icon -->
+  <path d="M150 280 L180 250 L200 260 L230 240 L256 255 L282 240 L312 260 L332 250 L362 280" 
+        stroke="#78350F" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M150 280 L150 300 L362 300 L362 280" 
+        stroke="#78350F" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Top Arc Text Path (Simulated) -->
+  <path id="topArc" d="M 100,256 A 156,156 0 0,1 412,256" fill="none"/>
+  <text fill="#78350F" font-size="20" font-weight="bold" font-family="Arial, sans-serif">
+    <textPath href="#topArc" startOffset="50%" text-anchor="middle">
+      MUSEUM LAMBUNG MANGKURAT
+    </textPath>
+  </text>
+  
+  <!-- Center Text -->
+  <text x="256" y="256" fill="#78350F" font-size="28" font-weight="bold" 
+        font-family="Arial, sans-serif" text-anchor="middle" dominant-baseline="middle">
+    BANJARBARU
+  </text>
+  
+  <!-- Bottom Arc Text Path (Simulated) -->
+  <path id="bottomArc" d="M 412,256 A 156,156 0 0,1 100,256" fill="none"/>
+  <text fill="#78350F" font-size="16" font-weight="bold" font-family="Arial, sans-serif">
+    <textPath href="#bottomArc" startOffset="50%" text-anchor="middle">
+      PROVINSI KALIMANTAN SELATAN
+    </textPath>
+  </text>
+  
+  <!-- Watermark -->
+  <text x="256" y="480" fill="#78350F" font-size="14" opacity="0.5"
+        font-family="Arial, sans-serif" text-anchor="middle">
+    PLACEHOLDER - Replace with official logo
+  </text>
+</svg>
